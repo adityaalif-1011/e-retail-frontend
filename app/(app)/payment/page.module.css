@@ -1,0 +1,156 @@
+.page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  max-width: 800px;
+}
+
+.summaryCard, .methodsCard {
+  align-self: start;
+}
+
+.totalDisplay {
+  text-align: center;
+  padding: 24px 0;
+}
+
+.totalLabel {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.totalAmount {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -1px;
+}
+
+.details {
+  border-top: 1px solid var(--border);
+  padding-top: 16px;
+}
+
+.detailRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: var(--text-secondary);
+  padding: 6px 0;
+}
+
+.methods {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.method {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: left;
+  width: 100%;
+}
+
+.method:hover {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+}
+
+.methodActive {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+}
+
+.methodIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  background: var(--neutral-100);
+  color: var(--text-primary);
+  flex-shrink: 0;
+}
+
+.methodActive .methodIcon {
+  background: var(--primary);
+  color: #fff;
+}
+
+.methodInfo { flex: 1; }
+.methodLabel { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+.methodDesc { font-size: 12px; color: var(--text-secondary); margin-top: 2px; }
+.methodCheck { color: var(--primary); flex-shrink: 0; }
+
+.successPage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - var(--navbar-height) - 80px);
+}
+
+.successCard {
+  text-align: center;
+  max-width: 420px;
+}
+
+.successIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--success-bg);
+  color: var(--success);
+  margin-bottom: 24px;
+}
+
+.successTitle {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.successDesc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+
+.invoice {
+  background: var(--neutral-50);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  text-align: left;
+  margin-bottom: 32px;
+}
+
+.invoiceRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.invoiceId { font-weight: 600; color: var(--text-primary); }
+.invoiceAmount { font-weight: 700; color: var(--text-primary); font-size: 16px; }
+.invoiceMethod { color: var(--primary); font-weight: 500; }
+
+.successActions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
